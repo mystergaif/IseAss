@@ -1,3 +1,5 @@
+![AssaultCube Cheat Gameplay](screen.png)
+
 # AssaultCube Linux Cheat
 
 An internal ESP cheat for AssaultCube 1.3.0.2 (x86_64) on Linux, using `LD_PRELOAD` to hook SDL and OpenGL.
