@@ -1,0 +1,18 @@
+# Binaries
+*.so
+libcheat.so
+get_offsets
+
+# Object files
+*.o
+
+# Profiling and Build
+profile/
+build/
+*.log
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
